@@ -1,0 +1,24 @@
+{
+  "name": "claude-academic-skills",
+  "version": "1.0.0",
+  "description": "Reescritura académica, traducción de investigación e integridad documental para Claude Code. Parafraseo genuino en español e inglés que preserva citas, cifras y datos; traducción ES↔EN con control de hedging; y edición quirúrgica de .docx con citas APA nativas de Word.",
+  "author": {
+    "name": "Marcelo Valerio",
+    "url": "https://github.com/valerio-bit"
+  },
+  "homepage": "https://github.com/valerio-bit/claude-academic-skills",
+  "repository": "https://github.com/valerio-bit/claude-academic-skills",
+  "license": "MIT",
+  "keywords": [
+    "academic",
+    "paraphrasing",
+    "parafraseo",
+    "translation",
+    "traduccion",
+    "spanish",
+    "apa",
+    "docx",
+    "scholarly-writing",
+    "research-integrity"
+  ]
+}

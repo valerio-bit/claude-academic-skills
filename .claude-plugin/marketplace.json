@@ -1,0 +1,17 @@
+{
+  "name": "claude-academic-skills",
+  "owner": {
+    "name": "Marcelo Valerio",
+    "url": "https://github.com/valerio-bit"
+  },
+  "description": "Skills de escritura académica para Claude Code: parafraseo genuino, traducción de investigación ES↔EN e integridad documental (.docx + citas APA nativas de Word).",
+  "plugins": [
+    {
+      "name": "claude-academic-skills",
+      "source": "./",
+      "description": "3 skills: parafraseo-academico, traduccion-investigacion, integridad-documental. Preserva citas, cifras y datos por diseño.",
+      "version": "1.0.0",
+      "license": "MIT"
+    }
+  ]
+}
